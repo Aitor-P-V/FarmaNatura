@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FarmaNatura: promociones, dermocosmética, higiene y bienestar en parafarmacia online con asistente orientativo.">
+  <title>FarmaNatura | Parafarmacia, Dermocosmética y Bienestar</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/styles.css">
+  <script src="./js/catalog.js" defer></script>
+  <script src="./js/gemini.js" defer></script>
+  <script src="./js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header" id="inicio">
+    <div class="header-brand">
+      <a href="#inicio" class="brand-link" aria-label="Inicio de FarmaNatura">
+        <img src="./assets/logo.svg" alt="Logotipo de FarmaNatura: hexágono verde con cruz farmacéutica" width="48" height="48">
+        <div>
+          <span class="brand-name">FarmaNatura</span>
+          <span class="brand-tagline">Cuidado diario y parafarmacia</span>
+        </div>
+      </a>
+      <button type="button" id="toggle-nav-btn" class="btn-icon" aria-expanded="true" aria-controls="main-nav" aria-label="Mostrar u ocultar menú de navegación">
+        Menú
+      </button>
+    </div>
+
+    <nav id="main-nav" class="main-nav" aria-label="Navegación principal">
+      <ul class="nav-list">
+        <li><a href="#inicio" class="nav-link active">Inicio</a></li>
+        <li><a href="#catalogo" class="nav-link">Catálogo</a></li>
+        <li><a href="#promociones" class="nav-link">Ofertas</a></li>
+        <li><a href="#asistente" class="nav-link">Asistente IA</a></li>
+        <li><a href="#pedido" class="nav-link">Pedido / Consulta</a></li>
+      </ul>
+
+      <div class="a11y-controls" role="group" aria-label="Controles de accesibilidad y vista">
+        <button type="button" id="font-decrease-btn" class="btn-control" aria-label="Reducir tamaño de texto">A-</button>
+        <button type="button" id="font-increase-btn" class="btn-control" aria-label="Aumentar tamaño de texto">A+</button>
+        <button type="button" id="theme-toggle-btn" class="btn-control" aria-pressed="false" aria-label="Cambiar entre modo claro y oscuro">Modo oscuro</button>
+      </div>
+    </nav>
+  </header>
+
+  <div class="layout-shell">
+    <main class="main-content">
+      <section class="hero-section" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="hero-badge">Envío gratuito en pedidos superiores a 39 €</p>
+          <h1 id="hero-title">Tu parafarmacia de confianza para el cuidado diario</h1>
+          <p>Descubre nuestra selección en dermocosmética, higiene, cuidado infantil y bienestar con asesoramiento orientativo inmediato y descuentos activos cada semana.</p>
+          <a href="#catalogo" class="btn-primary">Explorar catálogo</a>
+        </div>
+        <figure class="hero-visual">
+          <img src="./assets/logo.svg" alt="Emblema oficial de FarmaNatura representando salud y bienestar natural" width="140" height="140">
+          <figcaption>Calidad farmacéutica y atención cercana.</figcaption>
+        </figure>
+      </section>
+
+      <section id="catalogo" class="catalog-section" aria-labelledby="catalog-title">
+        <div class="section-header">
+          <h2 id="catalog-title">Catálogo de Productos</h2>
+          <p>Filtra por categoría o busca por nombre y principio activo en tiempo real.</p>
+        </div>
+
+        <div class="catalog-controls">
+          <div class="search-box">
+            <label for="search-input">Buscar producto:</label>
+            <input type="search" id="search-input" name="search" placeholder="Ej. ácido hialurónico, solar SPF50, gel..." autocomplete="off">
+          </div>
+
+          <div class="filter-group" role="group" aria-label="Filtrar por categoría">
+            <button type="button" class="filter-btn active" data-category="todos">Todos</button>
+            <button type="button" class="filter-btn" data-category="dermocosmetica">Dermocosmética</button>
+            <button type="button" class="filter-btn" data-category="higiene">Higiene</button>
+            <button type="button" class="filter-btn" data-category="infantil">Infantil</button>
+            <button type="button" class="filter-btn" data-category="bienestar">Bienestar</button>
+          </div>
+        </div>
+
+        <p id="results-counter" class="results-counter" aria-live="polite">Mostrando 6 productos disponibles</p>
+
+        <div id="product-grid" class="product-grid">
+          <!-- Renderizado dinámico mediante js/catalog.js -->
+        </div>
+      </section>
+
+      <section id="promociones" class="table-section" aria-labelledby="promo-title">
+        <div class="section-header">
+          <h2 id="promo-title">Tabla Comparativa de Promociones Activas</h2>
+          <p>Consulta los formatos destacados, su activo principal y el ahorro directo aplicado este mes.</p>
+        </div>
+
+        <div class="table-wrapper">
+          <table class="promo-table">
+            <caption>Promociones vigentes en FarmaNatura (precios con IVA incluido)</caption>
+            <thead>
+              <tr>
+                <th scope="col">Producto</th>
+                <th scope="col">Categoría</th>
+                <th scope="col">Activo / Formato</th>
+                <th scope="col">Precio Habitual</th>
+                <th scope="col">Precio Oferta</th>
+                <th scope="col">Disponibilidad</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Sérum Hidratante HydraPlus</td>
+                <td>Dermocosmética</td>
+                <td>Ácido Hialurónico 2% · 30 ml</td>
+                <td>24,50 €</td>
+                <td><strong>18,90 €</strong> (-23%)</td>
+                <td>En stock</td>
+              </tr>
+              <tr>
+                <td>Fotoprotector Fluido SPF 50+</td>
+                <td>Dermocosmética</td>
+                <td>Filtros UVA/UVB + Niacinamida · 50 ml</td>
+                <td>21,00 €</td>
+                <td><strong>15,75 €</strong> (-25%)</td>
+                <td>En stock</td>
+              </tr>
+              <tr>
+                <td>Gel Dermoprotector Avena</td>
+                <td>Higiene</td>
+                <td>Extracto de Avena Coloidal · 750 ml</td>
+                <td>12,90 €</td>
+                <td><strong>9,95 €</strong> (-23%)</td>
+                <td>En stock</td>
+              </tr>
+              <tr>
+                <td>Bálsamo Reparador Pediátrico</td>
+                <td>Infantil</td>
+                <td>Pantenol 5% + Óxido de Zinc · 100 ml</td>
+                <td>14,20 €</td>
+                <td><strong>11,35 €</strong> (-20%)</td>
+                <td>Últimas unidades</td>
+              </tr>
+              <tr>
+                <td>Complejo Magnesio + Vitamina B6</td>
+                <td>Bienestar</td>
+                <td>Citrato de Magnesio · 60 comprimidos</td>
+                <td>16,80 €</td>
+                <td><strong>13,40 €</strong> (-20%)</td>
+                <td>En stock</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="pedido" class="form-section" aria-labelledby="form-title">
+        <div class="section-header">
+          <h2 id="form-title">Reserva de Pedido o Consulta Farmacéutica</h2>
+          <p>Completa tus datos para tramitar tu reserva con recogida en farmacia o envío a domicilio.</p>
+        </div>
+
+        <form id="order-form" class="order-form" novalidate>
+          <div class="form-field">
+            <label for="customer-name">Nombre y apellidos *</label>
+            <input type="text" id="customer-name" name="customerName" required minlength="3" placeholder="Ej. Laura García Pérez">
+            <span class="field-error" id="error-name" aria-live="polite"></span>
+          </div>
+
+          <div class="form-field">
+            <label for="customer-email">Correo electrónico *</label>
+            <input type="email" id="customer-email" name="customerEmail" required placeholder="ejemplo@correo.com">
+            <span class="field-error" id="error-email" aria-live="polite"></span>
+          </div>
+
+          <div class="form-field">
+            <label for="customer-phone">Teléfono de contacto *</label>
+            <input type="tel" id="customer-phone" name="customerPhone" required pattern="[0-9]{9}" placeholder="600123456">
+            <span class="field-error" id="error-phone" aria-live="polite"></span>
+          </div>
+
+          <div class="form-field">
+            <label for="inquiry-type">Tipo de solicitud *</label>
+            <select id="inquiry-type" name="inquiryType" required>
+              <option value="">-- Selecciona una opción --</option>
+              <option value="envio">Pedido con envío a domicilio (24-48h)</option>
+              <option value="recogida">Reserva para recogida en farmacia</option>
+              <option value="consulta">Consulta orientativa sobre dermocosmética</option>
+              <option value="promocion">Información sobre packs y promociones</option>
+            </select>
+            <span class="field-error" id="error-type" aria-live="polite"></span>
+          </div>
+
+          <div class="form-field form-field-full">
+            <label for="customer-notes">Observaciones o detalle adicional</label>
+            <textarea id="customer-notes" name="customerNotes" rows="3" placeholder="Indica preferencias horarias o detalles sobre tu consulta..."></textarea>
+          </div>
+
+          <div class="form-actions form-field-full">
+            <button type="submit" id="submit-order-btn" class="btn-primary">Confirmar solicitud</button>
+            <p id="form-feedback" class="form-feedback" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <aside class="side-panel" aria-label="Panel lateral de cesta y asistente">
+      <section class="panel-card" aria-labelledby="cart-title">
+        <div class="panel-header">
+          <h2 id="cart-title">Tu Cesta (<span id="cart-count">0</span>)</h2>
+          <button type="button" id="toggle-cart-btn" class="btn-collapse" aria-expanded="true" aria-controls="cart-body">Minimizar</button>
+        </div>
+        <div id="cart-body" class="panel-body">
+          <ul id="cart-items" class="cart-list">
+            <li class="cart-empty">Aún no has añadido productos.</li>
+          </ul>
+          <div class="cart-summary">
+            <p>Total estimado: <strong id="cart-total">0,00 €</strong></p>
+            <button type="button" id="clear-cart-btn" class="btn-secondary">Vaciar cesta</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="asistente" class="panel-card" aria-labelledby="ai-title">
+        <div class="panel-header">
+          <h2 id="ai-title">Asistente de Cuidado (Gemini IA)</h2>
+          <button type="button" id="toggle-ai-btn" class="btn-collapse" aria-expanded="true" aria-controls="ai-body">Minimizar</button>
+        </div>
+        <div id="ai-body" class="panel-body">
+          <p class="ai-disclaimer">Orientación general sobre rutinas de parafarmacia. No sustituye consejo médico ni farmacéutico.</p>
+          <form id="ai-form" class="ai-form">
+            <label for="ai-prompt">¿Qué rutina o producto buscas?</label>
+            <textarea id="ai-prompt" name="aiPrompt" rows="3" required placeholder="Ej. Rutina básica de hidratación y protección solar para piel sensible..."></textarea>
+            <button type="submit" id="ai-submit-btn" class="btn-primary">Consultar a Gemini</button>
+          </form>
+          <div id="ai-status" class="ai-status" role="status" aria-live="polite"></div>
+          <div id="ai-response" class="ai-response"></div>
+        </div>
+      </section>
+    </aside>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-content">
+      <p><strong>FarmaNatura</strong> · Proyecto Académico M04 Lenguajes de Marcas (La Salle FP Online).</p>
+      <p>Contenido exclusivamente demostrativo y orientativo; consulte siempre a su farmacéutico o médico.</p>
+      <nav aria-label="Enlaces del pie de página">
+        <a href="#inicio">Subir arriba</a>
+        <a href="#catalogo">Catálogo</a>
+        <a href="#promociones">Promociones</a>
+        <a href="#pedido">Contacto</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
