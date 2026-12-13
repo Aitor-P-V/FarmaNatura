@@ -21,7 +21,7 @@ Aplicación web interactiva desarrollada con tecnologías estándar nativas (**H
 | **Tipografía principal** | Elegir la tipografía para los títulos y encabezados (fuente y tamaños sugeridos). | `Montserrat` — H1: `2rem` (32px), H2: `1.5rem` (24px), H3: `1.125rem` (18px). |
 | **Tipografía secundaria** | Elegir la tipografía para los textos de párrafo y cuerpo de contenido. | `Open Sans` — Tamaño base de párrafo: `1rem` (16px). |
 | **Repositorio GitHub** | Enlace URL del repositorio público en GitHub. | https://github.com/Aitor-P-V/FarmaNatura.git |
-| **Despliegue Vercel** | Enlace URL público de la aplicación operativa en Vercel. | `https://farmanatura.vercel.app` *(actualizar tras desplegar en Tarea #5)* |
+| **Despliegue Vercel** | Enlace URL público de la aplicación operativa en Vercel. | `https://farmanatura-five.vercel.app`  |
 
 ---
 
