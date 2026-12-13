@@ -2,8 +2,9 @@
    MÓDULO DE INTEGRACIÓN CON GEMINI API (js/gemini.js)
    ========================================================================== */
 
-const GEMINI_API_URL =
-  'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent';
+
+  const GEMINI_API_URL =
+  'https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent';
 const GEMINI_KEY_STORAGE = 'farmanatura_gemini_api_key';
 
 const aiForm = document.getElementById('ai-form');
